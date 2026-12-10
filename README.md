@@ -1,3 +1,3 @@
-# Patina Garage – Rechtliches
+# Drivepoint – Rechtliches
 
-Öffentliche Seiten für die App Patina Garage (GitHub Pages): Datenschutzerklärung und Kontolöschung.
+Öffentliche Seiten für die App Drivepoint (GitHub Pages): Datenschutzerklärung und Kontolöschung.
